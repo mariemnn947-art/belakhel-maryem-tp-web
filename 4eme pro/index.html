@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+  <header>
+    <img class="imageinto" src="Capture.PNG" alt="Pierre - Feuille - Ciseaux">
+  </header>
+
+  <main>
+    <div class="block">
+      <div>
+        <i class="fa-solid fa-user" aria-hidden="true"></i>
+        <span>Score : <span class="score">0</span></span>
+      </div>
+      <div>
+        <i class="fa-solid fa-desktop" aria-hidden="true"></i>
+        <span>Ordinateur : <span class="computer">0</span></span>
+      </div>
+    </div>
+
+    <div class="choices">
+      <img src="pierre.png" class="rock" onclick="pierre()" alt="Pierre">
+      <img src="feuille.png" class="rock" onclick="feuille()" alt="Feuille">
+      <img src="ciseaux.png" class="rock" onclick="ciseaux()" alt="Ciseaux">
+    </div>
+
+    <p id="resultat">À vous de jouer !</p>
+
+    <div>
+      <input type="button" value="Réinitialiser" onclick="resetScore()" class="butt">
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

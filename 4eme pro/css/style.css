@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: url("Gemini_Generated_Image_69e1a7cf42c1e5cd.jpeg") left top / cover no-repeat;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px;
+}
+
+.imageinto {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 16px;
+}
+
+.block {
+  border: solid #59249c;
+  width: min(420px, 100%);
+  padding: 12px 20px;
+  border-radius: 20px;
+  background-color: #d8cbe9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fa-user {
+  color: #59249c;
+  font-size: 16px;
+  margin-right: 6px;
+}
+
+.rock {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.rock:hover {
+  transform: scale(1.06);
+}
+
+#resultat {
+  background-color: #ffffff;
+  color: #2d1452;
+  padding: 12px 24px;
+  border-radius: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.butt {
+  border: solid #59249c;
+  min-width: 220px;
+  height: 50px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background-color: #59249c;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.butt:hover {
+  background-color: #431978;
+}
