@@ -1,0 +1,273 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body{
+  background-position: center ;
+    background-size: cover auto;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    
+}
+.body2 {
+  background:url("2b13551b-aae0-4401-bbed-d6f7a4059fb5.jfif");
+  color: #ffffff;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+.body {
+  background:url("1d44a933-44a1-49f0-bfb1-026c866f73bc.jfif");
+  color: #ffffff;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.653);
+    height:120px;
+    border-radius: 70px;
+}
+.lien,.img{
+    display: inline-block;
+    padding: 30px;
+}
+.lien{
+    position: relative;
+    left:30%;
+    bottom: 80px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: bisque;
+    
+
+}
+.lien:hover{
+    color: rgb(51, 48, 82);
+    text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+h1{
+    font-size: 100px;
+}
+section{
+    position: relative;
+    left:100px;
+    top: 100px;
+}
+.menu{
+    display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #49270595, #0c0647);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(98, 84, 255, 0.4);
+  
+}
+.menu:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(108, 114, 255, 0.55);
+}
+.pz{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+    position: relative;
+    bottom: 100px;
+}
+.np{
+    text-align:center;
+    color: rgb(255, 255, 255);
+    width: 200px;
+    height: 50px;
+    background-color: #40473fab;
+    position: relative;
+    bottom: 100px;
+    border-radius: 20px;
+}
+.col1,.col2,.col3{
+    display: inline-block;
+    padding: 100px;
+    position: relative;
+    bottom:100px;
+}
+.body3{
+    background: url("7db4fb8b-3e13-44b6-9cd1-c949d12346a5.jfif");
+}
+h2{
+    font-size:50px;
+}
+.section2{
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.657);
+    width: 50%;
+    height:70%;
+    padding-top: 20px;
+    padding-left: 50px;
+border-radius: 20px;
+
+
+    
+}
+
+.features-container {
+      display: flex;
+
+      gap: 40px;
+      color: #e6dac3; /* Couleur beige/doré clair */
+    }
+
+    .feature-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+      min-width: 150px;
+    }
+
+    .feature-item svg {
+      width: 32px;
+      height: 32px;
+      stroke: #e6dac3;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .feature-item p {
+      margin: 0;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+    }
+
+    /* Barre verticale de séparation */
+    .divider {
+      width: 1px;
+      height: 50px;
+      background-color: #e6dac3;
+      opacity: 0.5;
+    }
+
+.body4{
+    background: url("Gemini_Generated_Image_f94b44471e53a45b.jpeg");
+    
+}
+.ppn{
+    position: relative;
+    width: 100%;
+    max-width: 3500px;
+}
+.ppn i{
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #2b2b2b;
+    pointer-events: none;
+}
+.ppn input{
+    width: 100%;
+    padding: 12px 15px 12px 42px;
+    border: 1px solid #999;
+    border-radius: 10px;
+    box-sizing: border-box;
+    outline: none;
+
+}
+.reservation{
+    background-color: #f3f1ec;
+    padding: 40px 30px;
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: arial,sans-serif;
+
+}
+.reservation-header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #3a0a0a;
+
+}
+.reservation-header::before,.reservation-header::after{
+    content: "";
+    height: 1px;
+    width: 60px;
+    background-color: #888;
+
+}
+.reservation h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 32px;
+    margin: 12px 0 25px;
+    color: #1f1f1f1f;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+form input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #aaa;
+  border-radius: 10px;
+  background-color: transparent;
+  font-size: 14px;
+  font-family: inherit;
+  color: #333;
+  box-sizing: border-box;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #6b7755;
+}
+
+form button {
+  width: 100%;
+  padding: 13px 20px;
+  margin-top: 8px;
+  background-color: #6b7755;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: #5a6547;
+}
+@media (max-width: 768px) {
+  .reservation-card {
+    padding: 30px 24px;
+  }
+}
+
+
+@media (max-width: 520px) {
+  .form-row {
+    flex-direction: column; 
+    gap: 16px;
+}
+}
