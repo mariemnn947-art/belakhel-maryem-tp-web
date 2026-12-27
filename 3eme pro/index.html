@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="script.js"></script>
+
+</head>
+<body>
+    <div class="navi">
+        <header>
+            <div>
+                <i class="fa-solid fa-list-check icon1"></i>
+                My To-Do List
+            </div>
+        </header>
+        <nav>
+            <div>
+                <i class="fa-solid fa-home icon2" ></i>
+                <a href="index.html">Home</a>
+            </div>
+            <div>
+
+
+            </div>
+        </nav>
+    </div>
+    <section>
+        <h1>
+            Organize pour day!
+        </h1><br><br>
+        <p>
+            Add,manage and track your tasks easily
+        </p>
+        <div class="inp">
+            <input type="text" id="task" class="task" placeholder="Enter a new task...">
+
+        
+            <button type="submit" class="add" onclick="ajout()" >+Add Task</button>
+        </div>
+        <div class="stats-container">
+
+    <div class="stat-card">
+        <div class="stat-icon purple">
+        <i class="fa-solid fa-list"></i>
+        </div>
+        <div class="stat-info">
+        <span class="stat-title">Total Tasks</span>
+        <span class="stat-number"></span>
+        </div>
+    </div>
+
+
+    <div class="stat-card">
+        <div class="stat-icon green">
+        <i class="fa-solid fa-check"></i>
+        </div>
+        <div class="stat-info">
+        <span class="stat-title">Completed</span>
+        <span class="stat-number"></span>
+        </div>
+  </div>
+</div>
+    <div id="vide"></div>
+
+    <ul id="liste"></ul>
+    </section>
+</body>
+</html>
